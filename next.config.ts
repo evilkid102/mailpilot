@@ -17,17 +17,7 @@ const nextConfig: NextConfig = {
     },
   },
   async headers() {
-    return [
-      { source: '/:path*', headers: securityHeaders },
-      // Review links carry a bearer token in the path: never leak it via Referer, never index it.
-      {
-        source: '/review/:path*',
-        headers: [
-          { key: 'Referrer-Policy', value: 'no-referrer' },
-          { key: 'X-Robots-Tag', value: 'noindex, nofollow' },
-        ],
-      },
-    ]
+    return [{ source: '/:path*', headers: securityHeaders }]
   },
 }
 

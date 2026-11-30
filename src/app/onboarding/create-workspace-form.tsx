@@ -46,7 +46,7 @@ export function CreateWorkspaceForm() {
       </Field>
       <Field label="Workspace URL" htmlFor="slug" error={errors.slug?.message}>
         <div className="border-border bg-surface-muted focus-within:border-brand-400 focus-within:ring-brand-400/20 flex items-center rounded-md border shadow-xs focus-within:ring-3">
-          <span className="text-muted-foreground pl-3 text-sm">postpilot.app/w/</span>
+          <span className="text-muted-foreground pl-3 text-sm">mailpilot.app/w/</span>
           <Input
             id="slug"
             className="border-0 bg-transparent pl-0.5 shadow-none focus-visible:ring-0"
