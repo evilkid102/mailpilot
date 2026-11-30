@@ -1,0 +1,10 @@
+pnpm-lock.yaml
+.next
+node_modules
+coverage
+playwright-report
+supabase/migrations
+**/database.types.ts
+**/test-results
+**/playwright-report
+**/supabase/config.jsonc
